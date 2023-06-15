@@ -55,7 +55,8 @@
 
 # Journa-Gami Entries
 
-## Feature: 
+## Feature: Creating Entries
+- [ ] 1. 
 
 
 
