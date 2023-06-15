@@ -56,7 +56,75 @@
 # Journa-Gami Entries
 
 ## Feature: Creating Entries
-- [ ] 1. 
+- [ ] 1. Logged-in users are able to create entries. When they click on a journal, they can add entries to that specific journal.
+- [ ] 2. Items they can include in a journal entry are a title, description, mood, favorite, dates, time, and tags. Potential future inclusions are weather/location.
+- [ ] 3. Users can submit these entries which will be added to their journal.
+
+## Feature: Viewing Entries
+- [ ] 1. Users can view entries simply by clicking on the corresponding journal.
+- [ ] 2. Entries can even be searched through the tags they include in the journal.
+
+## Feature: Editing Entries
+- [ ] 1. Users can edit the entries that they have created.
+- [ ] 2. They can change the title, mood, description, favorite, and tags for their entry.
+- [ ] 3. The user has to be verified that they own this entry.
+
+## Feature: Deleting Entries
+- [ ] 1. Users can delete entries once they find an entry in a journal they no longer wish to keep.
+- [ ] 2. Users must verify if they are sure they want to delete their entry.
+
+# Journa-Gami Virtual Pet
+
+## Feature: Creation of Virtual Pet
+- [ ] 1. When users create an account, they will automatically be assigned a digital pet.
+- [ ] 2. The user will be able to give it a name.
+
+## Feature: Viewing a Virtual Pet
+- [ ] 1. Throughout the whole website, the user will be able to see their virtual pet.
+- [ ] 2. The virtual pet could be idle in the environment that they are in.
+- [ ] 3. The user can tap on their virtual pet to see some dialogue.
+
+## Feature: Editing a Virtual Pet
+- [ ] 1. Users will be able to modify the name of their pet.
+- [ ] 2. Users will be able to affect the virtual pet's happiness by neglecting the pet or by feeding the pet by creating entries.
+
+# Journa-Gami Entry Images
+
+## Feature: Create an Entry Image
+- [ ] 1. Logged-in users can add images to their entries to give them more personality.
+- [ ] 2. They can add up to four images to their entries.
+- [ ] 3. Users can use image links or AWS to upload their images.
+
+## Feature: View an Entry Image
+- [ ] 1. When a user views an entry, they can see the images associated with the image as well.
+
+## Feature: Edit an Entry Image
+- [ ] 1. Users can choose to add more images to their entry as long as it doesn't exceed the limit.
+- [ ] 2. Users can alternate to a different photo from a different spot if they so wish.
+
+## Feature: Delete an Entry Image
+- [ ] 1. Users can delete entry images from their entries with the ease of a button click.
+
+# Journa-Gami Tags
+
+## Feature: Create a Tag
+- [ ] 1. When users create an entry, they can add tags to their entry.
+- [ ] 2. These tags will be stored in the database along with the owner 
+
+## Feature: Viewing Tags
+- [ ] 1. Users can view their tags with a search bar.
+- [ ] 2. Once a tag is selected, a collection of entries with that tag will be displayed.
+
+## Feature: Editing Tags
+- [ ] 1. Users can change the name of their tags.
+- [ ] 2. If the tag name is new and has not existed for that user, then a new tag for that user will be created.
+
+## Feature: Deleting Tags
+- [ ] 1. Users can delete tags from entries.
+- [ ] 2. When a tag is deleted from an entry, that entry will no longer appear under the search of that pre-existing tag.
+
+
+ 
 
 
 
