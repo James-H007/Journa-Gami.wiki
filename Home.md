@@ -1,1 +1,3 @@
 Welcome to the Journa-Gami wiki!
+
+* [MVP-List](https://github.com/James-H007/Journa-Gami/wiki/MVP-List)
