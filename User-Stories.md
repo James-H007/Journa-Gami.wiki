@@ -31,7 +31,7 @@
    * I can click on a Demo User button to log me in and allow me access as a normal user.
      * So that I can test the site's features and functionality without needing to stop and enter credentials.
 
-## Journa-Gami Journals
+# Journa-Gami Journals
 ## Feature: Create Journals
 - [ ] 1. When a logged-in user clicks on the button to create a journal, they will be redirected to a form to create a journal.
 - [ ] 2. While creating the journal, they can make the title of the journal and even upload an image to change the cover of the journal. They can even select some preset journal covers.
