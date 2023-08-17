@@ -86,9 +86,9 @@
 
 ## Feature: Editing a Virtual Pet
 - [ ] 1. Users will be able to modify the name of their pet.
-- [ ] 2. Users will be able to affect the virtual pet's happiness by neglecting the pet or by feeding the pet by creating entries.
+- [ ] 2. Users will be able to affect the virtual pet's happiness by feeding them using tickets. Tickets are granted when creating a daily entry.
 
-# Journa-Gami Entry Images
+# Journa-Gami Entry Images [Bonus TBA] 
 
 ## Feature: Create an Entry Image
 - [ ] 1. Logged-in users can add images to their entries to give them more personality.
@@ -107,7 +107,7 @@
 
 # Journa-Gami Tags
 
-## Feature: Create a Tag
+## Feature: Create a Tag [Bonus TBA]
 - [ ] 1. When users create an entry, they can add tags to their entry.
 - [ ] 2. These tags will be stored in the database along with the owner 
 
